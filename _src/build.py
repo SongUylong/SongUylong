@@ -440,9 +440,9 @@ def wins(w):
 def footer(w):
     s = Svg(w, "Let's connect: uylongsong@gmail.com"); m = s.m
     h = 250 if m else 300
-    crop = (60, 130, 930, 1050)
-    fw = 218 if m else 276; fh = fw * (crop[3] - crop[1]) / (crop[2] - crop[0])
-    fx = w - fw - (0 if m else 44)
+    crop = (60, 130, 1000, 1050)
+    fw = 226 if m else 298; fh = fw * (crop[3] - crop[1]) / (crop[2] - crop[0])
+    fx = w - fw - (0 if m else 34)
     s.add('<g clip-path="url(#clip)">')
     s.image(fx, h - fh + 4, fw, fh, img_uri(HERE / "figure/back-kit.png", (fw * 2, fh * 2), crop)); s.add("</g>")
     if not m: s.prop("paddle", 418, 40, 70); s.prop("ball", 462, 176, 34, 1.8)
