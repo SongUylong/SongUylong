@@ -5,10 +5,10 @@
 <picture><source media="(max-width: 600px)" srcset="./assets/about-m.svg"><img src="./assets/about.svg" width="100%" alt="Full-stack developer based in Phnom Penh. Now: agent loops at sala.co, tech and operations at GYLDC, and growing Opportunity for Cambodia. Studying Management Information Systems at Paragon International University. 14 projects shipped, coding since 2023. Available for new projects."></picture>
 
 <p>
-<a href="https://portfolio.uylonglab.xyz/"><img src="./assets/btn-portfolio.svg" height="38" alt="Portfolio"></a>
-<a href="https://portfolio.uylonglab.xyz/assets/Song_Uylong_CV.pdf"><img src="./assets/btn-cv.svg" height="38" alt="View CV"></a>
-<a href="https://kh.linkedin.com/in/uylong-song-9683aa2aa"><img src="./assets/btn-linkedin.svg" height="38" alt="LinkedIn"></a>
-<a href="mailto:uylongsong@gmail.com"><img src="./assets/btn-email.svg" height="38" alt="Email"></a>
+<a href="https://portfolio.uylonglab.xyz/"><img src="./assets/btn-portfolio.svg" height="36" alt="Portfolio"></a>
+<a href="https://portfolio.uylonglab.xyz/assets/Song_Uylong_CV.pdf"><img src="./assets/btn-cv.svg" height="36" alt="View CV"></a>
+<a href="https://kh.linkedin.com/in/uylong-song-9683aa2aa"><img src="./assets/btn-linkedin.svg" height="36" alt="LinkedIn"></a>
+<a href="mailto:uylongsong@gmail.com"><img src="./assets/btn-email.svg" height="36" alt="Email"></a>
 </p>
 
 <picture><source media="(max-width: 600px)" srcset="./assets/head-work-m.svg"><img src="./assets/head-work.svg" width="100%" alt="Shipped projects"></picture>

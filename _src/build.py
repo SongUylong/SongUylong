@@ -234,10 +234,9 @@ def about(w):
     for i, c in enumerate((ACCENT, WARM, LIME)): s.add(f'<circle cx="{24 + i * 17}" cy="23" r="5" fill="{c}"/>')
     s.text(tw - 22, 28, "uylong@pnh: ~", "mono", 14, TEXT3, "end")
     s.add(f'<rect x="1" y="45" width="{tw - 2}" height="1.5" fill="{LINE}"/>')
-    s.css.append("@keyframes in{from{opacity:0}}.ln{animation:in .15s linear both}@keyframes blink{50%{opacity:0}}.caret{animation:blink 1.1s steps(1) infinite}")
-    y, t = 78, .3
+    s.css.append("@keyframes blink{50%{opacity:0}}.caret{animation:blink 1.1s steps(1) infinite}")
+    y = 78
     for mark, line in TERM:
-        s.add(f'<g class="ln" style="animation-delay:{t:g}s">')
         x = 24
         if mark == "ok":
             s.add(f'<circle cx="{x + 5}" cy="{y - 5.5:g}" r="4.5" fill="{LIME}"/>'); x += 20
@@ -245,8 +244,7 @@ def about(w):
             s.text(x, y, mark, "mono", size, LIME if mark == "$" else ACCENT); x += 20
         end = s.text(x, y, line, "mono", size, LIME if mark == "ok" else TEXT if mark == "$" else TEXT2)
         if mark == "ok": s.add(f'<rect class="caret" x="{end + 6:g}" y="{y - 15:g}" width="9" height="18" fill="{LIME}"/>')
-        s.add("</g>")
-        y += lh; t += .45 if mark == "$" else .2
+        y += lh
     if m:
         gap, cw, ch, top = 10, (w - 10) / 2, 78, th + 10
         for i, (k, v) in enumerate(FACTS):
